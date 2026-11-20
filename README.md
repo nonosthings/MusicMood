@@ -29,7 +29,7 @@ bpm: (optional) beats per minute, 20–300
 - **Headers:** `title` and `artist` are required. `isrc` and `bpm` are optional.
 - **Sections:** one `[mood start-end hint]` per section. Several sections can share a line: `[neutral 0:00-1:30] [anger 1:31-2:00]`.
 - **Times:** `m:ss` or `h:mm:ss`. Each section must end after it starts. Gaps between sections keep the song's usual album colors.
-- **Moods:** `neutral`, `calm`, `happy`, `sad`, `hype`, `anger`, `intense`.
+- **Moods:** `neutral`, `calm`, `chill`, `happy`, `dreamy`, `romantic`, `nostalgic`, `ethereal`, `sad`, `hype`, `triumphant`, `anger`, `intense`, `dark`.
 - **Hints (optional):** pick which cover color a section uses instead of the mood's usual pick.
   - `dominant`: the color that covers the most of the cover.
   - `lightest`, `darkest`: the brightest or darkest cover color.

@@ -10,7 +10,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MOODS = {"neutral", "calm", "happy", "sad", "hype", "anger", "intense"}
+MOODS = {
+    "neutral", "calm", "chill", "happy", "dreamy", "romantic", "nostalgic",
+    "ethereal", "sad", "hype", "triumphant", "anger", "intense", "dark",
+}
 HINTS = {"dominant", "lightest", "darkest", "vivid"}
 MAX_BYTES = 64 * 1024
 INTENSITIES = {"whisper", "soft", "normal", "strong", "intense", "shout"}

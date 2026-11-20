@@ -1,5 +1,7 @@
 {
   "songs": {
+    "eminem|stan": "songs/eminem/Eminem - Stan (feat. Dido).wbmm",
+    "ishowspeed|headshotgasinthetruck": "songs/ishowspeed/IShowSpeed - Head Shot - Gas In The Truck.wbmm",
     "kendricklamar|euphoria": "songs/kendrick-lamar/euphoria.wbmm"
   }
 }
