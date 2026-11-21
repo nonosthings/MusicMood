@@ -43,11 +43,18 @@ Anything else, like an unknown mood or hint, makes the whole file invalid, and t
 | --- | --- | --- |
 | neutral | the main color | slightly lighter |
 | calm | blues, teals, greens, or a soft light color | slightly lighter |
+| chill | greens and teals, otherwise a muted color | slightly lighter |
 | happy | yellows | lighter |
+| dreamy | purples and lavenders, otherwise a soft light color | lighter |
+| romantic | pinks and magentas | a bit lighter |
+| nostalgic | oranges and ambers | a bit darker |
+| ethereal | the lightest color | much lighter |
 | sad | blues and purples | darker |
 | hype | the most vivid color | the lightest color |
+| triumphant | golds and oranges, otherwise the brightest vivid color | the lightest color |
 | anger | reds | the darkest color |
 | intense | reds or purples, otherwise the main color | the darkest color |
+| dark | the darkest color | much darker |
 
 A cover that is almost entirely one color uses that color for every mood.
 
